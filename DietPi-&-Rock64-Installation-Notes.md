@@ -72,12 +72,13 @@ TODO: the follwing might only be a Rock64 issue:
  - `systemctl enable wpa-supplicant`
  - restore `/etc/network/interfaces`
 
-# Continue with original installation instructions
-Some pitfalls:
+# Some pitfalls:
  - Automatic hotspot (hostapd) does not seem to work
  - Had to disable 64bit check
+ - Setting of static IP does not work (on DietPi this is done in `/etc/network/interface`, which remains untouched)
+ - GPIO is RaspberryPi specific. I had success using `https://github.com/fadedreamz/R64.GPIO` as an in-place replacement in version 2, Have not finished a version 3 module yet.
 
-# SPI NFC on Rock64
+# SPI on Rock64
 
-Here be dragons:
+Should be possible, but its not straight forward:
 https://lorenz.brun.one/spi-on-rock64/
